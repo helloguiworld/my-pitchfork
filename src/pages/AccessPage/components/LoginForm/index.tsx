@@ -80,7 +80,6 @@ export default function LoginForm() {
             <div className="buttons">
                 <Button
                     color={"var(--color-blue)"}
-                    // colorFilled
                     onClick={() => navigate('/register')}
                 >
                     SIGN UP
@@ -88,7 +87,6 @@ export default function LoginForm() {
                 <Button
                     color={"var(--color-purple)"}
                     onClick={() => navigate('/forgot-password')}
-                    inactive={!import.meta.env.VITE_FORGOT_PASSWORD}
                 >
                     RESET PASSWORD
                 </Button>
