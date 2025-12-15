@@ -87,7 +87,6 @@ export default function LoginForm() {
                 <Button
                     color={"var(--color-purple)"}
                     onClick={() => navigate('/forgot-password')}
-                    inactive
                 >
                     RESET PASSWORD
                 </Button>
