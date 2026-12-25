@@ -3,7 +3,7 @@ import Page from '../../components/Page'
 import { useParams, Navigate } from 'react-router-dom'
 
 import NewAccountTutorial from './NewAccountTutorial'
-import NewFeaturesTutorial from './NewFeaturesTutorial'
+import UpdatesTutorial from './UpdatesTutorial'
 
 import './styles.scss'
 // export type TutorialsPageProps = {
@@ -19,8 +19,10 @@ export default function TutorialsPage() {
         switch (tutorial) {
             case 'new-account':
                 return <NewAccountTutorial />
+            case 'updates':
+                return <UpdatesTutorial />
             case 'new-features':
-                return <NewFeaturesTutorial />
+                return <Navigate to="/tutorials/updates" replace />
             default:
                 return <Navigate to="/" replace />
         }

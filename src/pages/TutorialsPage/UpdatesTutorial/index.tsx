@@ -23,11 +23,11 @@ import feedImg from '../../../assets/images/tutorials/feed.jpeg'
 
 
 // import './styles.scss'
-export type NewFeaturesTutorialProps = {
+export type UpdatesTutorialProps = {
     free?: boolean,
 }
 
-export default function NewFeaturesTutorial(props: NewFeaturesTutorialProps) {
+export default function UpdatesTutorial(props: UpdatesTutorialProps) {
     const authContext = useContext(AuthContext)
 
     const navigate = useNavigate()
