@@ -1,0 +1,31 @@
+div.update-date {
+    align-self: stretch;
+    padding: 8px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+
+    &::before,
+    &::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+        background-color: var(--color-extra-light-grey);
+    }
+
+    >span.update-date-text {
+        color: var(--color-dark-grey);
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.125em;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    div.update-date {
+        padding: 8px 32px;
+    }
+}

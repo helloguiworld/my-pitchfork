@@ -5,6 +5,7 @@ import { AuthContext } from '../../../contexts/AuthContext'
 
 import UseExample from '../../../components/UseExample'
 import Button from '../../../components/Button'
+import UpdateDate from '../components/UpdateDate'
 
 import deleteButtonImg from '../../../assets/images/tutorials/delete button.jpeg'
 import deleteReviewImg from '../../../assets/images/tutorials/delete review.jpeg'
@@ -40,6 +41,8 @@ export default function NewFeaturesTutorial(props: NewFeaturesTutorialProps) {
                     {/* <p>Are you ready to connect? 👀</p> */}
                 </div>
 
+                <UpdateDate date='2025-09-14' />
+
                 <UseExample
                     title='Keep It Tidy'
                     titleText={['Not happy with a review?']}
@@ -52,6 +55,8 @@ export default function NewFeaturesTutorial(props: NewFeaturesTutorialProps) {
                     spacedBottom
                 />
 
+                <UpdateDate date='2025-09-10' />
+
                 <UseExample
                     title='Explore the Artist'
                     description='Discover more with just one click! 👆'
@@ -63,6 +68,8 @@ export default function NewFeaturesTutorial(props: NewFeaturesTutorialProps) {
                     img={searchImg}
                     spacedBottom
                 />
+
+                <UpdateDate date='2024-11-08' />
 
                 <UseExample
                     title='Reviews'
