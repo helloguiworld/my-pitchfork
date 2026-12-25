@@ -290,10 +290,10 @@ export default function ReviewPage() {
                                                 >
                                                     <span>{
                                                         trackScoresIsClean ?
-                                                            "FILL BEFORE SAVE" :
+                                                            "FILL TO SAVE" :
                                                             needToSave ?
-                                                                hasReview ? "UPDATE REVIEW" : "SAVE REVIEW" :
-                                                                "REVIEW UPDATED"
+                                                                "SAVE" :
+                                                                "SAVED"
                                                     }</span>
                                                 </Button>
                                                 {
@@ -304,7 +304,7 @@ export default function ReviewPage() {
                                                         onClick={deleteMyReview}
                                                         fetching={deleting}
                                                     >
-                                                        <span>DELETE REVIEW</span>
+                                                        <span>DELETE</span>
                                                     </Button>
                                                 }
                                             </>
