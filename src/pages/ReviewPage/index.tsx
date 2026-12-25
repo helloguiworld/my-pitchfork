@@ -120,7 +120,7 @@ export default function ReviewPage() {
     }, [album])
 
     return (
-        <Page id='review-page' banners={['#mypitchfork', 'review-save']}>
+        <Page id='review-page' banners={['#mypitchfork']}>
             {
                 albumFetching ?
                     <Squares className='spaced' />

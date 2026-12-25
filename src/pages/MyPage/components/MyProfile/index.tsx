@@ -85,20 +85,6 @@ export default function MyProfile(props: MyProfileProps) {
                         </Banner>
                     )
             }
-
-            {
-                IS_ACCOUNT_OWNER &&
-                <div className="group">
-                    <Banner color='var(--color-purple)'>
-                        <p className='title'>This is just the beginning!</p>
-                        <p>New features <strong>coming soon</strong>. ✨</p>
-                    </Banner>
-                    <Banner color='var(--color-blue)'>
-                        <p className='title'>This page is under development 👨‍💻</p>
-                        <p>If you have any issues, <strong><a href="mailto:mypitchfork.fun@gmail.com">contact us</a></strong>.</p>
-                    </Banner>
-                </div>
-            }
         </>
     )
 }
