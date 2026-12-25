@@ -41,6 +41,11 @@ div.album-review {
 
                 >span.artist {
                     cursor: pointer;
+                    transition: .2s;
+
+                    &:hover {
+                        color: var(--color-blue);
+                    }
                 }
             }
 
