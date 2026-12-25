@@ -2,7 +2,7 @@ import { useState, ChangeEvent, useContext, useEffect } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { AuthContext } from '../../contexts/AuthContext'
 
-import { MdImage } from "react-icons/md"
+import { MdImage, MdDeleteOutline } from "react-icons/md"
 import { FaSpotify, FaInstagram } from "react-icons/fa6"
 
 import Page from '../../components/Page'
@@ -280,33 +280,34 @@ export default function ReviewPage() {
                                                     maxLength={TEXT_REVIEW_LIMIT * 1.1}
                                                 />
 
-                                                <Button
-                                                    className={'save-review'}
-                                                    color="var(--color-blue)"
-                                                    colorFilled
-                                                    inactive={!needToSave || trackScoresIsClean}
-                                                    onClick={saveMyReview}
-                                                    fetching={saving}
-                                                >
-                                                    <span>{
-                                                        trackScoresIsClean ?
-                                                            "FILL TO SAVE" :
-                                                            needToSave ?
-                                                                "SAVE" :
-                                                                "SAVED"
-                                                    }</span>
-                                                </Button>
-                                                {
-                                                    hasReview &&
+                                                <div className="review-actions">
                                                     <Button
                                                         className={'delete-review'}
                                                         color="var(--color-red)"
-                                                        onClick={deleteMyReview}
+                                                        biggerIcon
+                                                        inactive={!hasReview}
+                                                        onClick={hasReview ? deleteMyReview : undefined}
                                                         fetching={deleting}
                                                     >
-                                                        <span>DELETE</span>
+                                                        <MdDeleteOutline />
                                                     </Button>
-                                                }
+                                                    <Button
+                                                        className={'save-review'}
+                                                        color="var(--color-blue)"
+                                                        colorFilled
+                                                        inactive={!needToSave || trackScoresIsClean}
+                                                        onClick={saveMyReview}
+                                                        fetching={saving}
+                                                    >
+                                                        <span>{
+                                                            trackScoresIsClean ?
+                                                                "FILL TO SAVE" :
+                                                                needToSave ?
+                                                                    "SAVE" :
+                                                                    "SAVED"
+                                                        }</span>
+                                                    </Button>
+                                                </div>
                                             </>
                                         }
                                     </div>
