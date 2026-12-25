@@ -41,40 +41,42 @@ export default function Feed() {
                                 <p>Please try again or contact us.</p>
                             </Notice>
                             :
-                            feedReviews?.length ?
-                                <>
-                                    <div className="title">
-                                        <p className='title'>Feed</p>
-                                        <p className='subtitle'>Explore last reviews from your community</p>
-                                    </div>
+                            <>
+                                <div className="title">
+                                    <p className='title'>Feed</p>
+                                    <p className='subtitle'>Explore last reviews from your community</p>
+                                </div>
 
-                                    <section id='feed-list'>
-                                        {
-                                            feedReviews?.map((feedReview, index) => (
-                                                <FeedItem
-                                                    key={index}
-                                                    feedReview={feedReview}
-                                                />
-                                            ))
-                                        }
+                                {
+                                    feedReviews?.length ?
+                                        <section id='feed-list'>
+                                            {
+                                                feedReviews?.map((feedReview, index) => (
+                                                    <FeedItem
+                                                        key={index}
+                                                        feedReview={feedReview}
+                                                    />
+                                                ))
+                                            }
 
-                                        {
-                                            nextPage &&
-                                            <Button
-                                                color={'var(--color-blue)'}
-                                                fetching={fetchingMore}
-                                                onClick={() => { readFeed((nextPage)) }}
-                                            >
-                                                <span>LOAD MORE</span>
-                                            </Button>
-                                        }
-                                    </section>
-                                </>
-                                :
-                                <Notice>
-                                    <p className="title">NO REVIEW TO SHOW</p>
-                                    <p>Start reviewing or follow other accounts to see their reviews</p>
-                                </Notice>
+                                            {
+                                                nextPage &&
+                                                <Button
+                                                    color={'var(--color-blue)'}
+                                                    fetching={fetchingMore}
+                                                    onClick={() => { readFeed((nextPage)) }}
+                                                >
+                                                    <span>LOAD MORE</span>
+                                                </Button>
+                                            }
+                                        </section>
+                                        :
+                                        <Notice>
+                                            <p className="title">NO REVIEW TO SHOW</p>
+                                            <p>Start reviewing or follow other accounts to build your feed</p>
+                                        </Notice>
+                                }
+                            </>
                 }
             </div>
         </>
